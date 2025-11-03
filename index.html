@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-g" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pratik's Portfolio</title>
+    
+    <!-- SEO and Meta Tags -->
+    <meta name="description" content="Pratik - A computer science undergraduate's portfolio. I like tinkering with things." />
+    <meta name="author" content="Pratik" />
+    <meta property="og:title" content="Pratik's Portfolio" />
+    <meta property="og:description" content="A computer science undergraduate's portfolio." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-domain.com" />
+    <meta name="theme-color" content="#1a1a1a">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'serif'],
+              sans: ['"Spectral"', 'sans-serif'],
+            },
+            colors: {
+              border: 'hsl(0 0% 14%)',
+              input: 'hsl(0 0% 14%)',
+              ring: 'hsl(347 80% 60%)',
+              background: 'hsl(0 0% 4%)',
+              foreground: 'hsl(0 0% 83%)',
+              primary: {
+                DEFAULT: 'hsl(347 70% 45%)',
+                foreground: 'hsl(0 0% 98%)',
+              },
+              secondary: {
+                DEFAULT: 'hsl(0 0% 10%)',
+                foreground: 'hsl(0 0% 90%)',
+              },
+              destructive: {
+                DEFAULT: 'hsl(0 84.2% 60.2%)',
+                foreground: 'hsl(0 0% 98%)',
+              },
+              muted: {
+                DEFAULT: 'hsl(0 0% 10%)',
+                foreground: 'hsl(0 0% 60%)',
+              },
+              accent: {
+                DEFAULT: 'hsl(347 70% 45%)',
+                foreground: 'hsl(0 0% 98%)',
+              },
+              popover: {
+                DEFAULT: 'hsl(0 0% 4%)',
+                foreground: 'hsl(0 0% 83%)',
+              },
+              card: {
+                DEFAULT: 'hsl(0 0% 6%)',
+                foreground: 'hsl(0 0% 83%)',
+              },
+            },
+            borderRadius: {
+              lg: `0.125rem`,
+              md: `0.125rem`,
+              sm: `0.125rem`,
+            },
+            boxShadow: {
+              'glow': '0 0 8px hsl(347, 70%, 45%, 0.5), 0 0 1px hsl(347, 70%, 45%)',
+            },
+            transitionTimingFunction: {
+              'gothic': 'cubic-bezier(0.16, 1, 0.3, 1)',
+            }
+          },
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Spectral:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      body {
+        font-family: 'Spectral', sans-serif;
+        background-color: hsl(0 0% 4%);
+        color: hsl(0 0% 83%);
+      }
+       .light body {
+        background-color: hsl(0, 0%, 96%);
+        color: hsl(0, 0%, 9%);
+       }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Cormorant Garamond', serif;
+      }
+      .grainy {
+        background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><g fill="none" stroke="%231a1a1a" stroke-width="0.5"><circle cx="400" cy="400" r="100"/><circle cx="400" cy="400" r="200"/><circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="400"/></g></svg>');
+        background-size: 800px 800px;
+        position: fixed;
+        top: -100%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        animation: grain 8s steps(10) infinite;
+        opacity: 0.15;
+        z-index: -1;
+      }
+       .light .grainy {
+        display: none;
+       }
+       @keyframes grain {
+          0%, 100% { transform: translate(0, 0); }
+          10% { transform: translate(-5%, -10%); }
+          20% { transform: translate(-15%, 5%); }
+          30% { transform: translate(7%, -25%); }
+          40% { transform: translate(-5%, 25%); }
+          50% { transform: translate(-15%, 10%); }
+          60% { transform: translate(15%, 0%); }
+          70% { transform: translate(0%, 15%); }
+          80% { transform: translate(3%, 35%); }
+          90% { transform: translate(-10%, 10%); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "framer-motion": "https://esm.sh/framer-motion@11.2.12?external=react"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
